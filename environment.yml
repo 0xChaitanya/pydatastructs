@@ -2,7 +2,7 @@ name: pyds-env
 channels:
   - conda-forge
 dependencies:
-  - python=3.9
+  - python=3.14
   - pip
   - pytest
   - pip:
